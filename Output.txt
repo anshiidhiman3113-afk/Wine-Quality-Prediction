@@ -1,0 +1,32 @@
+Wine Quality Prediction Results
+-------------------------------
+
+Algorithm Used:
+Random Forest Classifier
+
+Dataset:
+Wine Quality Dataset
+
+Number of Features:
+11
+
+Features Used:
+Fixed Acidity
+Volatile Acidity
+Citric Acid
+Residual Sugar
+Chlorides
+Free Sulfur Dioxide
+Total Sulfur Dioxide
+Density
+pH
+Sulphates
+Alcohol
+
+
+Model Accuracy:
+Generated after running the model
+
+
+Result:
+The Machine Learning model successfully predicts wine quality based on chemical properties.
